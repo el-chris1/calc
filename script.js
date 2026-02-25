@@ -48,6 +48,24 @@ updateScreen()
 }
 
 
-function pressOperator(operator){
-    console.log(operator)
+function pressOperator(operator) {
+
+
+setStatus("")
+
+    if (typedNumberText === '' && storedNumber === null){
+        setStatus("type a number first")
+   
 }
+
+if (storedNumber === null){
+    storedNumber = Number (typedNumberText)
+    currentOperator = operator
+    historyParts = [string(storedNumber), currentOperator]
+    typedNumberText = ''
+    updateScreen()
+    
+    }
+}
+
+
